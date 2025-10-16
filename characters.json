@@ -1,0 +1,741 @@
+[
+  {
+    "meta": {
+      "name": "Cormactic Duff",
+      "race": "Human",
+      "gender": "Male",
+      "age": 20,
+      "profession": "Rogue",
+      "postName": "",
+      "level": 50,
+      "alignment": "—",
+  "portrait": "images/cormactic.png",
+      "references": [
+        { "label": "Human", "href": "https://gswiki.play.net/Human" },
+        { "label": "Rogue", "href": "https://gswiki.play.net/Rogue" }
+      ]
+    },
+    "experience": { "experience": 2620118, "nextLevelAt": 2648000 },
+    "wealth": { "silvers": 9214 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 96, "bonus": 28 },
+      { "key": "CON", "label": "Constitution", "normal": 95, "bonus": 22 },
+      { "key": "DEX", "label": "Dexterity", "normal": 96, "bonus": 23 },
+      { "key": "AGL", "label": "Agility", "normal": 96, "bonus": 23 },
+      { "key": "DIS", "label": "Discipline", "normal": 89, "bonus": 19 },
+      { "key": "AUR", "label": "Aura", "normal": 81, "bonus": 15 },
+      { "key": "LOG", "label": "Logic", "normal": 89, "bonus": 24 },
+      { "key": "INT", "label": "Intuition", "normal": 70, "bonus": 15 },
+      { "key": "WIS", "label": "Wisdom", "normal": 73, "bonus": 11 },
+      { "key": "INF", "label": "Influence", "normal": 50, "bonus": 0 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 124, "ranks": 32, "group": "Combat" },
+      { "name": "Combat Maneuvers", "bonus": 178, "ranks": 78, "group": "Combat" },
+      { "name": "Brawling", "bonus": 202, "ranks": 102, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 202, "ranks": 102, "group": "Combat" },
+      { "name": "Dodging", "bonus": 202, "ranks": 102, "group": "Combat" },
+      { "name": "Arcane Symbols", "bonus": 90, "ranks": 20, "group": "Arcane" },
+      { "name": "Survival", "bonus": 151, "ranks": 51, "group": "Wilderness" },
+      { "name": "Disarming Traps", "bonus": 253, "ranks": 153, "group": "Rogue" },
+      { "name": "Picking Locks", "bonus": 253, "ranks": 153, "group": "Rogue" },
+      { "name": "Perception", "bonus": 253, "ranks": 153, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 140, "ranks": 40, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 140, "ranks": 40, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 151, "ranks": 51, "group": "Wilderness" }
+    ],
+    "spells": [],
+    "features": {
+      "hairColor": "black",
+      "hairStyle": "shoulder length",
+      "hairTexture": "braided",
+      "hairQuirks": "swept back from the temples",
+      "eyeColor": "blue",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "bronze",
+      "face": "unshaven",
+      "height": "short",
+      "distinguishingMark": "broad shoulders"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 55 },
+      { "left": "Brave", "right": "Cowardly", "value": 70 },
+      { "left": "Pacifist", "right": "Violent", "value": 35 },
+      { "left": "Agreeable", "right": "Contrary", "value": 40 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 60 },
+      { "left": "Frugal", "right": "Big Spender", "value": 45 },
+      { "left": "Extrovert", "right": "Introvert", "value": 65 },
+      { "left": "Collected", "right": "Wild", "value": 30 }
+    ],
+    "tags": ["Locksmith", "Sneaky", "Streetwise"],
+    "notes": "Silvergate regular with a talent for vanishing into crowds and picking a lock before you finish asking."
+  },
+
+  {
+    "meta": {
+      "name": "Reugo",
+      "race": "Giantman",
+      "gender": "Male",
+      "age": 35,
+      "profession": "Warrior",
+      "postName": "Warbringer",
+      "level": 100,
+      "alignment": "—",
+  "portrait": "images/reugo.png",
+      "references": [
+        { "label": "Giantman", "href": "https://gswiki.play.net/Giantman" },
+        { "label": "Warrior", "href": "https://gswiki.play.net/Warrior" }
+      ]
+    },
+    "experience": { "experience": 10193666, "nextLevelAt": 10195000 },
+    "wealth": { "silvers": 0 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 100, "bonus": 40 },
+      { "key": "CON", "label": "Constitution", "normal": 100, "bonus": 35 },
+      { "key": "DEX", "label": "Dexterity", "normal": 100, "bonus": 20 },
+      { "key": "AGL", "label": "Agility", "normal": 100, "bonus": 20 },
+      { "key": "DIS", "label": "Discipline", "normal": 100, "bonus": 25 },
+      { "key": "AUR", "label": "Aura", "normal": 100, "bonus": 20 },
+      { "key": "LOG", "label": "Logic", "normal": 100, "bonus": 20 },
+      { "key": "INT", "label": "Intuition", "normal": 100, "bonus": 25 },
+      { "key": "WIS", "label": "Wisdom", "normal": 100, "bonus": 25 },
+      { "key": "INF", "label": "Influence", "normal": 81, "bonus": 20 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 305, "ranks": 205, "group": "Combat" },
+      { "name": "Shield Use", "bonus": 315, "ranks": 215, "group": "Combat" },
+      { "name": "Combat Maneuvers", "bonus": 302, "ranks": 202, "group": "Combat" },
+      { "name": "Blunt Weapons", "bonus": 318, "ranks": 218, "group": "Combat" },
+      { "name": "Two-Handed Weapons", "bonus": 74, "ranks": 16, "group": "Combat" },
+      { "name": "Multi Opponent Combat", "bonus": 302, "ranks": 202, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 357, "ranks": 257, "group": "Combat" },
+      { "name": "Dodging", "bonus": 302, "ranks": 202, "group": "Combat" },
+      { "name": "Arcane Symbols", "bonus": 185, "ranks": 85, "group": "Arcane" },
+      { "name": "Magic Item Use", "bonus": 185, "ranks": 85, "group": "Arcane" },
+      { "name": "Harness Power", "bonus": 50, "ranks": 10, "group": "Arcane" },
+      { "name": "Perception", "bonus": 202, "ranks": 102, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 140, "ranks": 40, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 140, "ranks": 40, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 25, "ranks": 5, "group": "Wilderness" },
+      { "name": "Trading", "bonus": 202, "ranks": 102, "group": "Social" }
+    ],
+    "spells": [],
+    "features": {
+      "hairColor": "jet black",
+      "hairStyle": "shoulder length",
+      "hairTexture": "tied back",
+      "hairQuirks": "with a red streak running through it",
+      "eyeColor": "black",
+      "eyeCharacter": "piercing",
+      "complexion": "tanned",
+      "nose": "classical",
+      "face": "clean-shaven",
+      "height": "shorter than average"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 68 },
+      { "left": "Brave", "right": "Cowardly", "value": 5 },
+      { "left": "Pacifist", "right": "Violent", "value": 80 },
+      { "left": "Agreeable", "right": "Contrary", "value": 80 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 80 },
+      { "left": "Frugal", "right": "Big Spender", "value": 35 },
+      { "left": "Extrovert", "right": "Introvert", "value": 60 },
+      { "left": "Collected", "right": "Wild", "value": 65 }
+    ],
+    "tags": ["Warbringer", "Tank", "Relentless"],
+    "notes": "Marches at the front and refuses to fall back; debt in Landing, respect everywhere else."
+  },
+
+  {
+    "meta": {
+      "name": "Kiviq",
+      "race": "Elf",
+      "gender": "Male",
+      "age": 30,
+      "profession": "Paladin",
+      "postName": "",
+      "level": 27,
+      "alignment": "—",
+  "portrait": "images/kiviq.png",
+      "references": [
+        { "label": "Elf", "href": "https://gswiki.play.net/Elf" },
+        { "label": "Paladin", "href": "https://gswiki.play.net/Paladin" }
+      ]
+    },
+    "experience": { "experience": 892866, "nextLevelAt": 899000 },
+    "wealth": { "silvers": 185 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 96, "bonus": 23 },
+      { "key": "CON", "label": "Constitution", "normal": 83, "bonus": 16 },
+      { "key": "DEX", "label": "Dexterity", "normal": 81, "bonus": 20 },
+      { "key": "AGL", "label": "Agility", "normal": 84, "bonus": 32 },
+      { "key": "DIS", "label": "Discipline", "normal": 79, "bonus": -1 },
+      { "key": "AUR", "label": "Aura", "normal": 74, "bonus": 17 },
+      { "key": "LOG", "label": "Logic", "normal": 73, "bonus": 11 },
+      { "key": "INT", "label": "Intuition", "normal": 51, "bonus": 0 },
+      { "key": "WIS", "label": "Wisdom", "normal": 81, "bonus": 15 },
+      { "key": "INF", "label": "Influence", "normal": 56, "bonus": 13 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 184, "ranks": 84, "group": "Combat" },
+      { "name": "Combat Maneuvers", "bonus": 96, "ranks": 22, "group": "Combat" },
+      { "name": "Polearm Weapons", "bonus": 154, "ranks": 54, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 114, "ranks": 28, "group": "Combat" },
+      { "name": "Dodging", "bonus": 114, "ranks": 28, "group": "Combat" },
+      { "name": "Harness Power", "bonus": 114, "ranks": 28, "group": "Spiritual" },
+      { "name": "Spirit Mana Control", "bonus": 114, "ranks": 28, "group": "Spiritual" },
+      { "name": "Perception", "bonus": 114, "ranks": 28, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 82, "ranks": 18, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 82, "ranks": 18, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Paladin", "ranks": 28 }
+    ],
+    "features": {
+      "hairColor": "golden",
+      "hairStyle": "chin length",
+      "hairQuirks": "worn in a single braid",
+      "eyeColor": "grey-green",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "bronze",
+      "face": "triangular",
+      "height": "very tall",
+      "distinguishingMark": "thin pointed ears"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 5 },
+      { "left": "Brave", "right": "Cowardly", "value": 15 },
+      { "left": "Pacifist", "right": "Violent", "value": 15 },
+      { "left": "Agreeable", "right": "Contrary", "value": 15 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 75 },
+      { "left": "Frugal", "right": "Big Spender", "value": 75 },
+      { "left": "Extrovert", "right": "Introvert", "value": 30 },
+      { "left": "Collected", "right": "Wild", "value": 20 }
+    ],
+    "tags": ["Oathbound", "Polearms", "Steadfast"],
+    "notes": "Carries a fiery spear and a quiet oath; prefers mercy first, then meteors."
+  },
+
+  {
+    "meta": {
+      "name": "Sairn",
+      "race": "Human",
+      "gender": "Male",
+      "age": 25,
+      "profession": "Bard",
+      "postName": "",
+      "level": 23,
+      "alignment": "—",
+  "portrait": "images/sairn.png",
+      "references": [
+        { "label": "Human", "href": "https://gswiki.play.net/Human" },
+        { "label": "Bard", "href": "https://gswiki.play.net/Bard" }
+      ]
+    },
+    "experience": { "experience": 664325, "nextLevelAt": 670000 },
+    "wealth": { "silvers": 2000 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 84, "bonus": 22 },
+      { "key": "CON", "label": "Constitution", "normal": 82, "bonus": 16 },
+      { "key": "DEX", "label": "Dexterity", "normal": 79, "bonus": 14 },
+      { "key": "AGL", "label": "Agility", "normal": 82, "bonus": 16 },
+      { "key": "DIS", "label": "Discipline", "normal": 75, "bonus": 12 },
+      { "key": "AUR", "label": "Aura", "normal": 79, "bonus": 14 },
+      { "key": "LOG", "label": "Logic", "normal": 82, "bonus": 21 },
+      { "key": "INT", "label": "Intuition", "normal": 67, "bonus": 13 },
+      { "key": "WIS", "label": "Wisdom", "normal": 64, "bonus": 7 },
+      { "key": "INF", "label": "Influence", "normal": 53, "bonus": 1 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 50, "ranks": 10, "group": "Combat" },
+      { "name": "Combat Maneuvers", "bonus": 99, "ranks": 23, "group": "Combat" },
+      { "name": "Brawling", "bonus": 148, "ranks": 48, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 99, "ranks": 23, "group": "Combat" },
+      { "name": "Dodging", "bonus": 99, "ranks": 23, "group": "Combat" },
+      { "name": "Harness Power", "bonus": 99, "ranks": 23, "group": "Arcane" },
+      { "name": "Mental Lore - Telepathy", "bonus": 96, "ranks": 22, "group": "Mental" },
+      { "name": "Survival", "bonus": 99, "ranks": 23, "group": "Wilderness" },
+      { "name": "Perception", "bonus": 99, "ranks": 23, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 82, "ranks": 18, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 82, "ranks": 18, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 99, "ranks": 23, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Bard", "ranks": 22 }
+    ],
+    "features": {
+      "hairColor": "dark brown",
+      "hairStyle": "bald",
+      "hairTexture": "curly",
+      "hairQuirks": "with lighter streaks",
+      "eyeColor": "pale blue",
+      "eyeCharacter": "silver-flecked",
+      "complexion": "nut brown",
+      "face": "triangular",
+      "height": "very tall",
+      "distinguishingMark": "neatly-trimmed beard"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 75 },
+      { "left": "Brave", "right": "Cowardly", "value": 65 },
+      { "left": "Pacifist", "right": "Violent", "value": 5 },
+      { "left": "Agreeable", "right": "Contrary", "value": 15 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 5 },
+      { "left": "Frugal", "right": "Big Spender", "value": 90 },
+      { "left": "Extrovert", "right": "Introvert", "value": 5 },
+      { "left": "Collected", "right": "Wild", "value": 20 }
+    ],
+    "tags": ["Performer", "Telepath", "Showman"],
+    "notes": "Keeps time with bruised knuckles and backup plans. Sings first, punches second."
+  },
+
+  {
+    "meta": {
+      "name": "Zof",
+      "race": "Halfling",
+      "gender": "Male",
+      "age": 24,
+      "profession": "Monk",
+      "postName": "",
+      "level": 23,
+      "alignment": "—",
+  "portrait": "images/zof.png",
+      "references": [
+        { "label": "Halfling", "href": "https://gswiki.play.net/Halfling" },
+        { "label": "Monk", "href": "https://gswiki.play.net/Monk" }
+      ]
+    },
+    "experience": { "experience": 669119, "nextLevelAt": 670000 },
+    "wealth": { "silvers": 2416 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 82, "bonus": 1 },
+      { "key": "CON", "label": "Constitution", "normal": 81, "bonus": 25 },
+      { "key": "DEX", "label": "Dexterity", "normal": 82, "bonus": 31 },
+      { "key": "AGL", "label": "Agility", "normal": 86, "bonus": 28 },
+      { "key": "DIS", "label": "Discipline", "normal": 87, "bonus": 13 },
+      { "key": "AUR", "label": "Aura", "normal": 70, "bonus": 5 },
+      { "key": "LOG", "label": "Logic", "normal": 85, "bonus": 22 },
+      { "key": "INT", "label": "Intuition", "normal": 61, "bonus": 15 },
+      { "key": "WIS", "label": "Wisdom", "normal": 70, "bonus": 10 },
+      { "key": "INF", "label": "Influence", "normal": 34, "bonus": -13 }
+    ],
+    "skills": [
+      { "name": "Combat Maneuvers", "bonus": 146, "ranks": 46, "group": "Combat" },
+      { "name": "Brawling", "bonus": 146, "ranks": 46, "group": "Combat" },
+      { "name": "Multi Opponent Combat", "bonus": 50, "ranks": 10, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 146, "ranks": 46, "group": "Combat" },
+      { "name": "Dodging", "bonus": 146, "ranks": 46, "group": "Combat" },
+      { "name": "Harness Power", "bonus": 25, "ranks": 5, "group": "Mental" },
+      { "name": "Survival", "bonus": 96, "ranks": 22, "group": "Wilderness" },
+      { "name": "Perception", "bonus": 99, "ranks": 23, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 70, "ranks": 15, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 70, "ranks": 15, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 99, "ranks": 23, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Minor Mental", "ranks": 15 }
+    ],
+    "features": {
+      "hairColor": "light brown",
+      "hairStyle": "shaven head",
+      "eyeColor": "pale blue",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "golden brown",
+      "nose": "broken",
+      "face": "bony",
+      "height": "tiny",
+      "distinguishingMark": "short beard"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 10 },
+      { "left": "Brave", "right": "Cowardly", "value": 5 },
+      { "left": "Pacifist", "right": "Violent", "value": 35 },
+      { "left": "Agreeable", "right": "Contrary", "value": 15 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 75 },
+      { "left": "Frugal", "right": "Big Spender", "value": 5 },
+      { "left": "Extrovert", "right": "Introvert", "value": 80 },
+      { "left": "Collected", "right": "Wild", "value": 12 }
+    ],
+    "tags": ["Disciplined", "Barehanded", "Efficient"],
+    "notes": "Moves like wind over rice paper—quiet, precise, and gone before the echo."
+  },
+
+  {
+    "meta": {
+      "name": "Thrakmahr",
+      "race": "Dark Elf",
+      "gender": "Male",
+      "age": 120,
+      "profession": "Sorcerer",
+      "postName": "",
+      "level": 25,
+      "alignment": "—",
+  "portrait": "images/thrakmahr.png",
+      "references": [
+        { "label": "Dark Elf", "href": "https://gswiki.play.net/Dark_elf" },
+        { "label": "Sorcerer", "href": "https://gswiki.play.net/Sorcerer" }
+      ]
+    },
+    "experience": { "experience": 750893, "nextLevelAt": 781500 },
+    "wealth": { "silvers": 89 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 82, "bonus": 16 },
+      { "key": "CON", "label": "Constitution", "normal": 84, "bonus": 12 },
+      { "key": "DEX", "label": "Dexterity", "normal": 71, "bonus": 20 },
+      { "key": "AGL", "label": "Agility", "normal": 67, "bonus": 13 },
+      { "key": "DIS", "label": "Discipline", "normal": 83, "bonus": 6 },
+      { "key": "AUR", "label": "Aura", "normal": 87, "bonus": 28 },
+      { "key": "LOG", "label": "Logic", "normal": 83, "bonus": 16 },
+      { "key": "INT", "label": "Intuition", "normal": 68, "bonus": 14 },
+      { "key": "WIS", "label": "Wisdom", "normal": 83, "bonus": 21 },
+      { "key": "INF", "label": "Influence", "normal": 45, "bonus": -7 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 15, "ranks": 3, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 108, "ranks": 26, "group": "Combat" },
+      { "name": "Arcane Symbols", "bonus": 108, "ranks": 26, "group": "Arcane" },
+      { "name": "Magic Item Use", "bonus": 108, "ranks": 26, "group": "Arcane" },
+      { "name": "Spell Aiming", "bonus": 108, "ranks": 26, "group": "Arcane" },
+      { "name": "Harness Power", "bonus": 108, "ranks": 26, "group": "Arcane" },
+      { "name": "Elemental Mana Control", "bonus": 108, "ranks": 26, "group": "Elemental" },
+      { "name": "Spirit Mana Control", "bonus": 108, "ranks": 26, "group": "Spiritual" },
+      { "name": "Sorcerous Lore - Necromancy", "bonus": 108, "ranks": 26, "group": "Sorcerous" },
+      { "name": "Perception", "bonus": 108, "ranks": 26, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 90, "ranks": 20, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 90, "ranks": 20, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 105, "ranks": 25, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Minor Elemental", "ranks": 30 },
+      { "list": "Minor Spiritual", "ranks": 7 },
+      { "list": "Sorcerer", "ranks": 26 }
+    ],
+    "features": {
+      "hairColor": "black",
+      "hairStyle": "short",
+      "hairTexture": "fine",
+      "hairQuirks": "with a red streak running through it",
+      "eyeColor": "sea green",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "golden brown",
+      "nose": "sharp",
+      "height": "tall",
+      "distinguishingMark": "angular pointed ears",
+      "vibe": "borderline evil"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 85 },
+      { "left": "Brave", "right": "Cowardly", "value": 40 },
+      { "left": "Pacifist", "right": "Violent", "value": 95 },
+      { "left": "Agreeable", "right": "Contrary", "value": 65 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 80 },
+      { "left": "Frugal", "right": "Big Spender", "value": 35 },
+      { "left": "Extrovert", "right": "Introvert", "value": 85 },
+      { "left": "Collected", "right": "Wild", "value": 15 }
+    ],
+    "tags": ["Necro-savvy", "Pyromantic", "Calculating"],
+    "notes": "Collects whispers like coins and spends them on unsettling bargains."
+  },
+
+  {
+    "meta": {
+      "name": "Orikst Amulek",
+      "race": "Elf",
+      "gender": "Male",
+      "age": 600,
+      "profession": "Cleric",
+      "postName": "Pilgrim",
+      "level": 41,
+      "alignment": "—",
+  "portrait": "images/orikst.png",
+      "references": [
+        { "label": "Elf", "href": "https://gswiki.play.net/Elf" },
+        { "label": "Cleric", "href": "https://gswiki.play.net/Cleric" }
+      ]
+    },
+    "experience": { "experience": 1859560, "nextLevelAt": 1888000 },
+    "wealth": { "silvers": 0 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 83, "bonus": 16 },
+      { "key": "CON", "label": "Constitution", "normal": 63, "bonus": 6 },
+      { "key": "DEX", "label": "Dexterity", "normal": 63, "bonus": 11 },
+      { "key": "AGL", "label": "Agility", "normal": 65, "bonus": 22 },
+      { "key": "DIS", "label": "Discipline", "normal": 73, "bonus": -4 },
+      { "key": "AUR", "label": "Aura", "normal": 100, "bonus": 30 },
+      { "key": "LOG", "label": "Logic", "normal": 78, "bonus": 14 },
+      { "key": "INT", "label": "Intuition", "normal": 100, "bonus": 25 },
+      { "key": "WIS", "label": "Wisdom", "normal": 100, "bonus": 25 },
+      { "key": "INF", "label": "Influence", "normal": 70, "bonus": 20 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 30, "ranks": 6, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 142, "ranks": 42, "group": "Combat" },
+      { "name": "Arcane Symbols", "bonus": 90, "ranks": 20, "group": "Arcane" },
+      { "name": "Magic Item Use", "bonus": 142, "ranks": 42, "group": "Arcane" },
+      { "name": "Spell Aiming", "bonus": 184, "ranks": 84, "group": "Arcane" },
+      { "name": "Harness Power", "bonus": 175, "ranks": 75, "group": "Spiritual" },
+      { "name": "Spirit Mana Control", "bonus": 142, "ranks": 42, "group": "Spiritual" },
+      { "name": "Spiritual Lore - Blessings", "bonus": 30, "ranks": 6, "group": "Spiritual" },
+      { "name": "Spiritual Lore - Religion", "bonus": 105, "ranks": 25, "group": "Spiritual" },
+      { "name": "Spiritual Lore - Summoning", "bonus": 70, "ranks": 15, "group": "Spiritual" },
+      { "name": "Perception", "bonus": 142, "ranks": 42, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 70, "ranks": 15, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 70, "ranks": 15, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 142, "ranks": 42, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Major Spiritual", "ranks": 20 },
+      { "list": "Minor Spiritual", "ranks": 20 },
+      { "list": "Cleric", "ranks": 58 }
+    ],
+    "features": {
+      "hairColor": "amber",
+      "hairStyle": "bald",
+      "eyeColor": "amber",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "alabaster",
+      "nose": "upturned",
+      "face": "oval",
+      "height": "shorter than average",
+      "distinguishingMark": "slightly downswept pointed ears"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 15 },
+      { "left": "Brave", "right": "Cowardly", "value": 43 },
+      { "left": "Pacifist", "right": "Violent", "value": 22 },
+      { "left": "Agreeable", "right": "Contrary", "value": 70 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 75 },
+      { "left": "Frugal", "right": "Big Spender", "value": 31 },
+      { "left": "Extrovert", "right": "Introvert", "value": 5 },
+      { "left": "Collected", "right": "Wild", "value": 30 }
+    ],
+    "tags": ["Healer", "Pilgrim", "Resolute"],
+    "notes": "Walks the old roads, pockets full of relic dust and quiet blessings."
+  },
+
+  {
+    "meta": {
+      "name": "Feaowyn Amulek",
+      "race": "Elf",
+      "gender": "Female",
+      "age": 120,
+      "profession": "Empath",
+      "postName": "",
+      "level": 44,
+      "alignment": "—",
+  "portrait": "images/feaowyn.png",
+      "references": [
+        { "label": "Elf", "href": "https://gswiki.play.net/Elf" },
+        { "label": "Empath", "href": "https://gswiki.play.net/Empath" }
+      ]
+    },
+    "experience": { "experience": 2098604, "nextLevelAt": 2132500 },
+    "wealth": { "silvers": 0 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 67, "bonus": 8 },
+      { "key": "CON", "label": "Constitution", "normal": 79, "bonus": 14 },
+      { "key": "DEX", "label": "Dexterity", "normal": 68, "bonus": 14 },
+      { "key": "AGL", "label": "Agility", "normal": 74, "bonus": 27 },
+      { "key": "DIS", "label": "Discipline", "normal": 74, "bonus": -3 },
+      { "key": "AUR", "label": "Aura", "normal": 86, "bonus": 23 },
+      { "key": "LOG", "label": "Logic", "normal": 79, "bonus": 14 },
+      { "key": "INT", "label": "Intuition", "normal": 68, "bonus": 9 },
+      { "key": "WIS", "label": "Wisdom", "normal": 100, "bonus": 25 },
+      { "key": "INF", "label": "Influence", "normal": 100, "bonus": 35 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 40, "ranks": 8, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 190, "ranks": 90, "group": "Combat" },
+      { "name": "Arcane Symbols", "bonus": 145, "ranks": 45, "group": "Arcane" },
+      { "name": "Magic Item Use", "bonus": 145, "ranks": 45, "group": "Arcane" },
+      { "name": "Spell Aiming", "bonus": 190, "ranks": 90, "group": "Arcane" },
+      { "name": "Harness Power", "bonus": 172, "ranks": 72, "group": "Spiritual" },
+      { "name": "Spirit Mana Control", "bonus": 145, "ranks": 45, "group": "Spiritual" },
+      { "name": "Spiritual Lore - Summoning", "bonus": 143, "ranks": 43, "group": "Spiritual" },
+      { "name": "Mental Lore - Telepathy", "bonus": 90, "ranks": 20, "group": "Mental" },
+      { "name": "Mental Lore - Transformation", "bonus": 90, "ranks": 20, "group": "Mental" },
+      { "name": "Perception", "bonus": 120, "ranks": 30, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 120, "ranks": 30, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 120, "ranks": 30, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 190, "ranks": 90, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Major Spiritual", "ranks": 25 },
+      { "list": "Minor Spiritual", "ranks": 30 },
+      { "list": "Empath", "ranks": 45 }
+    ],
+    "features": {
+      "hairColor": "sandy blonde",
+      "hairStyle": "long",
+      "hairTexture": "loose",
+      "hairQuirks": "worn in elaborate braids",
+      "eyeColor": "grey",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "tanned",
+      "face": "long",
+      "height": "very tall"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 35 },
+      { "left": "Brave", "right": "Cowardly", "value": 15 },
+      { "left": "Pacifist", "right": "Violent", "value": 65 },
+      { "left": "Agreeable", "right": "Contrary", "value": 15 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 35 },
+      { "left": "Frugal", "right": "Big Spender", "value": 75 },
+      { "left": "Extrovert", "right": "Introvert", "value": 15 },
+      { "left": "Collected", "right": "Wild", "value": 32 }
+    ],
+    "tags": ["Compassionate", "Battle-Healer", "Telepath"],
+    "notes": "Mends bones with a smile and flattening beam—soft hands, hard resolve."
+  },
+
+  {
+    "meta": {
+      "name": "Kieli Whitfoot",
+      "race": "Halfling",
+      "gender": "Male",
+      "age": 23,
+      "profession": "Wizard",
+      "postName": "",
+      "level": 45,
+      "alignment": "—",
+  "portrait": "images/kieli.png",
+      "references": [
+        { "label": "Halfling", "href": "https://gswiki.play.net/Halfling" },
+        { "label": "Wizard", "href": "https://gswiki.play.net/Wizard" },
+        { "label": "Silvergate Emblem", "href": "https://gswiki.play.net/images/gswiki/thumb/a/ab/Silvergatemblem.jpg/255px-Silvergatemblem.jpg" }
+      ]
+    },
+    "experience": { "experience": 2147402, "nextLevelAt": 2216000 },
+    "wealth": { "silvers": 0 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 54, "bonus": -13 },
+      { "key": "CON", "label": "Constitution", "normal": 62, "bonus": 16 },
+      { "key": "DEX", "label": "Dexterity", "normal": 99, "bonus": 39 },
+      { "key": "AGL", "label": "Agility", "normal": 69, "bonus": 19 },
+      { "key": "DIS", "label": "Discipline", "normal": 82, "bonus": 11 },
+      { "key": "AUR", "label": "Aura", "normal": 100, "bonus": 20 },
+      { "key": "LOG", "label": "Logic", "normal": 100, "bonus": 30 },
+      { "key": "INT", "label": "Intuition", "normal": 72, "bonus": 21 },
+      { "key": "WIS", "label": "Wisdom", "normal": 96, "bonus": 23 },
+      { "key": "INF", "label": "Influence", "normal": 72, "bonus": 6 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 20, "ranks": 4, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 146, "ranks": 46, "group": "Combat" },
+      { "name": "Arcane Symbols", "bonus": 146, "ranks": 46, "group": "Arcane" },
+      { "name": "Magic Item Use", "bonus": 146, "ranks": 46, "group": "Arcane" },
+      { "name": "Spell Aiming", "bonus": 188, "ranks": 88, "group": "Arcane" },
+      { "name": "Harness Power", "bonus": 153, "ranks": 53, "group": "Elemental" },
+      { "name": "Elemental Mana Control", "bonus": 149, "ranks": 49, "group": "Elemental" },
+      { "name": "Elemental Lore - Air", "bonus": 93, "ranks": 21, "group": "Elemental" },
+      { "name": "Elemental Lore - Fire", "bonus": 99, "ranks": 23, "group": "Elemental" },
+      { "name": "Elemental Lore - Water", "bonus": 10, "ranks": 2, "group": "Elemental" },
+      { "name": "Perception", "bonus": 146, "ranks": 46, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 122, "ranks": 31, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 120, "ranks": 30, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Major Elemental", "ranks": 41 },
+      { "list": "Minor Elemental", "ranks": 40 },
+      { "list": "Wizard", "ranks": 36 }
+    ],
+    "features": {
+      "hairColor": "jet black",
+      "hairStyle": "chin length",
+      "hairTexture": "curly",
+      "hairQuirks": "with a white streak running through it",
+      "eyeColor": "green",
+      "eyeCharacter": "gold-flecked",
+      "complexion": "alabaster",
+      "face": "clean-shaven",
+      "height": "tiny",
+      "distinguishingMark": "large feet",
+      "personality": "fun loving troublemaker",
+      "bodyType": "thin but tough"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 5 },
+      { "left": "Brave", "right": "Cowardly", "value": 65 },
+      { "left": "Pacifist", "right": "Violent", "value": 15 },
+      { "left": "Agreeable", "right": "Contrary", "value": 3 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 15 },
+      { "left": "Frugal", "right": "Big Spender", "value": 95 },
+      { "left": "Extrovert", "right": "Introvert", "value": 5 },
+      { "left": "Collected", "right": "Wild", "value": 55 }
+    ],
+    "tags": ["Prankster", "Elementalist", "Quickdraw"],
+    "notes": "Laughs mid-incantation and still lands the perfect bolt—chaos with cadence."
+  },
+
+  {
+    "meta": {
+      "name": "Chronotheus K'trael",
+      "race": "Giantman",
+      "gender": "Male",
+      "age": 31,
+      "profession": "Ranger",
+      "postName": "Master Fletcher",
+      "level": 43,
+      "alignment": "—",
+  "portrait": "images/chronotheus.png",
+      "references": [
+        { "label": "Giantman", "href": "https://gswiki.play.net/Giantman" },
+        { "label": "Ranger", "href": "https://gswiki.play.net/Ranger" }
+      ]
+    },
+    "experience": { "experience": 2000622, "nextLevelAt": 2050000 },
+    "wealth": { "silvers": 0 },
+    "stats": [
+      { "key": "STR", "label": "Strength", "normal": 81, "bonus": 30 },
+      { "key": "CON", "label": "Constitution", "normal": 83, "bonus": 26 },
+      { "key": "DEX", "label": "Dexterity", "normal": 91, "bonus": 15 },
+      { "key": "AGL", "label": "Agility", "normal": 90, "bonus": 15 },
+      { "key": "DIS", "label": "Discipline", "normal": 85, "bonus": 17 },
+      { "key": "AUR", "label": "Aura", "normal": 91, "bonus": 15 },
+      { "key": "LOG", "label": "Logic", "normal": 91, "bonus": 15 },
+      { "key": "INT", "label": "Intuition", "normal": 81, "bonus": 15 },
+      { "key": "WIS", "label": "Wisdom", "normal": 81, "bonus": 15 },
+      { "key": "INF", "label": "Influence", "normal": 38, "bonus": -1 }
+    ],
+    "skills": [
+      { "name": "Armor Use", "bonus": 144, "ranks": 44, "group": "Combat" },
+      { "name": "Ranged Weapons", "bonus": 188, "ranks": 88, "group": "Combat" },
+      { "name": "Ambush", "bonus": 90, "ranks": 20, "group": "Combat" },
+      { "name": "Multi Opponent Combat", "bonus": 50, "ranks": 10, "group": "Combat" },
+      { "name": "Physical Fitness", "bonus": 144, "ranks": 44, "group": "Combat" },
+      { "name": "Dodging", "bonus": 164, "ranks": 64, "group": "Combat" },
+      { "name": "Harness Power", "bonus": 144, "ranks": 44, "group": "Spiritual" },
+      { "name": "Spirit Mana Control", "bonus": 105, "ranks": 25, "group": "Spiritual" },
+      { "name": "Spiritual Lore - Blessings", "bonus": 50, "ranks": 10, "group": "Spiritual" },
+      { "name": "Survival", "bonus": 144, "ranks": 44, "group": "Wilderness" },
+      { "name": "Perception", "bonus": 188, "ranks": 88, "group": "Wilderness" },
+      { "name": "Climbing", "bonus": 70, "ranks": 15, "group": "Wilderness" },
+      { "name": "Swimming", "bonus": 70, "ranks": 15, "group": "Wilderness" },
+      { "name": "First Aid", "bonus": 144, "ranks": 44, "group": "Wilderness" }
+    ],
+    "spells": [
+      { "list": "Minor Spiritual", "ranks": 3 },
+      { "list": "Ranger", "ranks": 41 }
+    ],
+    "features": {
+      "hairColor": "chestnut",
+      "hairStyle": "shoulder length",
+      "hairTexture": "wavy",
+      "eyeColor": "stormy grey",
+      "complexion": "tanned"
+    },
+    "personalityAxes": [
+      { "left": "Nice", "right": "Mean", "value": 35 },
+      { "left": "Brave", "right": "Cowardly", "value": 10 },
+      { "left": "Pacifist", "right": "Violent", "value": 32 },
+      { "left": "Agreeable", "right": "Contrary", "value": 65 },
+      { "left": "Idealistic", "right": "Pragmatic", "value": 80 },
+      { "left": "Frugal", "right": "Big Spender", "value": 15 },
+      { "left": "Extrovert", "right": "Introvert", "value": 85 },
+      { "left": "Collected", "right": "Wild", "value": 5 }
+    ],
+    "tags": ["Ambitious", "Decisive", "Stubborn"],
+    "notes": "Master fletcher who prays to the wind before every shot; the cougar approves."
+  }
+]

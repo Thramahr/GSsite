@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Characters | Thrakmahr's Realm</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Profiles and stats for playable characters in Thrakmahr's Realm. Browse builds, skills, and lore notes.">
+
+  <!-- FantaCSS Theme -->
+  <link rel="stylesheet" href="https://unpkg.com/jamezmca/fanta.min.css">
+
+  <!-- Bootstrap -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Custom Styles (optional) -->
+  <link href="styles.css" rel="stylesheet">
+  <!-- Favicon (PNG) and touch icon -->
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+
+<body class="bg-dark text-light">
+  <!-- Sticky Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Thrakmahr's Realm</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+          <li class="nav-item"><a class="nav-link" href="scripts.html">Scripts</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <!-- Page Content -->
+  <div class="container my-5">
+    <h1 class="mb-4">My Characters</h1>
+    <p class="mb-4">Here are the adventurers I command across Elanthia. Each one brings a unique tactical edge to the battlefield.</p>
+
+    <div class="row g-4">
+      <!-- React Mount -->
+      <div class="col-12">
+        <div id="chronotheus-app"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Shared Footer -->
+  <footer class="text-center py-4 bg-primary text-white">
+    <p>&copy; 2025 Thrakmahr. All rights reserved. Powered by magic and modular scripts.</p>
+  </footer>
+
+  <!-- React + Babel (CDN) -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin></script>
+
+  <!-- All components + JSON loader in one block -->
+  <script type="text/babel" data-presets="env,react">
+    const { useMemo, useState, useEffect } = React;
+
+    /* ===== Utilities ===== */
+    const DotRow = ({ filled = 0, total = 5 }) => (
+      <div className="d-flex gap-1">
+        {Array.from({ length: total }).map((_, i) => (
+          <span
+            key={i}
+            className={"d-inline-block rounded-circle border border-secondary " + (i < filled ? "bg-secondary" : "")}
+            style={{ width: 10, height: 10 }}
+          />
+        ))}
+      </div>
+    );
+
+    const Range = ({ value }) => (
+      <div className="position-relative w-100" style={{ height: 6, background: "rgba(255,255,255,.1)", borderRadius: 4 }}>
+        <div className="position-absolute top-0 start-0 h-100 bg-info" style={{ width: `${Math.min(100, Math.max(0, value))}%`, borderRadius: 4 }} />
+      </div>
+    );
+
+    function groupBy(list, key) {
+      return (list || []).reduce((acc, item) => {
+        const k = item[key] || "Other";
+        if (!acc[k]) acc[k] = [];
+        acc[k].push(item);
+        return acc;
+      }, {});
+    }
+
+    /* ===== CharacterProfile (uses Notes under identity, no Beliefs/Timers) ===== */
+    const CharacterProfile = ({ c }) => {
+      const expPct = Math.min(100, (c.experience?.experience || 0) / (c.experience?.nextLevelAt || 1) * 100);
+      const grouped = useMemo(() => groupBy(c.skills, "group"), [c.skills]);
+
+      return (
+        <div className="card border-light bg-dark text-white">
+          <div className="card-body">
+            {/* HEADER with portrait */}
+            <div className="row g-3 align-items-stretch mb-3">
+              <div className="col-12 col-lg-3">
+                {/* Square portrait slot */}
+                <div className="ratio ratio-1x1 rounded-3 overflow-hidden border border-secondary">
+                  <img
+                    src={c.meta.portrait}
+                    alt={c.meta.name + ' portrait'}
+                    className="w-100 h-100"
+                    style={{ objectFit: 'cover' }}
+                  />
+                </div>
+              </div>
+              <div className="col-12 col-lg-9 d-flex flex-column">
+                <div>
+                  <h2 className="h3 mb-1">{c.meta.name}</h2>
+                  <div className="small mb-1">
+                    <strong className="text-info">{c.meta.race}</strong> • {c.meta.profession}
+                    {c.meta.postName ? <> (<span className="text-secondary">{c.meta.postName}</span>)</> : null}
+                    {" • "}Level {c.meta.level}
+                  </div>
+                  <div className="small text-secondary mb-2">
+                    Age {c.meta.age} • {c.meta.gender} • Alignment: {c.meta.alignment || "—"}
+                  </div>
+
+                  {/* Notes under identity */}
+                  {c.notes ? (
+                    <div className="mt-1">
+                      <h6 className="h6 border-bottom pb-1">Notes</h6>
+                      <p className="small text-secondary mb-2">{c.notes}</p>
+                    </div>
+                  ) : null}
+                </div>
+
+                <div className="mt-auto">
+                  <div className="small text-secondary">Progress to next level</div>
+                  <div className="progress" style={{ height: "6px" }}>
+                    <div className="progress-bar bg-info" style={{ width: expPct + "%" }} />
+                  </div>
+                  {c.experience?.experience != null && c.experience?.nextLevelAt != null ? (
+                    <div className="small text-secondary mt-1">
+                      {c.experience.experience.toLocaleString()} / {c.experience.nextLevelAt.toLocaleString()} XP
+                    </div>
+                  ) : null}
+                </div>
+              </div>
+            </div>
+
+            {/* GRID */}
+            <div className="row g-3">
+              {/* LEFT: Stats */}
+              <div className="col-lg-4">
+                <h5 className="h6 border-bottom pb-1">Stats</h5>
+                <div className="row row-cols-2 gy-2">
+                  {(c.stats || []).map((s) => (
+                    <div key={s.key} className="col">
+                      <div className="fw-bold">{s.key}</div>
+                      <div className="small text-secondary">{s.label}</div>
+                      <div className="small">{s.normal} ({s.bonus >= 0 ? "+" : ""}{s.bonus})</div>
+                    </div>
+                  ))}
+                </div>
+
+                {Array.isArray(c.spells) && c.spells.length > 0 ? (
+                  <div className="mt-3">
+                    <h6 className="h6 border-bottom pb-1">Spells</h6>
+                    {c.spells.map(sp => (
+                      <div key={sp.list} className="d-flex justify-content-between align-items-center mb-2">
+                        <span className="small">{sp.list}</span>
+                        <div className="d-flex align-items-center gap-2">
+                          <DotRow total={50} filled={sp.ranks} />
+                          <span className="small text-secondary">{sp.ranks}</span>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+
+              {/* MIDDLE: Skills */}
+              <div className="col-lg-4">
+                <h5 className="h6 border-bottom pb-1">Skills</h5>
+                {Object.entries(grouped).map(([group, list]) => (
+                  <div key={group} className="mb-2">
+                    <div className="text-info small fw-semibold mb-1">{group}</div>
+                    {list.map((sk) => (
+                      <div key={sk.name} className="d-flex justify-content-between small">
+                        <span>{sk.name}</span>
+                        <span>{sk.bonus}/{sk.ranks}</span>
+                      </div>
+                    ))}
+                  </div>
+                ))}
+              </div>
+
+              {/* RIGHT: Personality + Features */}
+              <div className="col-lg-4">
+                <h5 className="h6 border-bottom pb-1">Personality</h5>
+                {(c.personalityAxes || []).map((ax, i) => (
+                  <div key={i} className="mb-2">
+                    <div className="d-flex justify-content-between small">
+                      <span>{ax.left}</span><span>{ax.right}</span>
+                    </div>
+                    <Range value={ax.value} />
+                  </div>
+                ))}
+                <div className="mt-2">
+                  {(c.tags || []).map((t) => <span key={t} className="badge bg-secondary me-1">{t}</span>)}
+                </div>
+
+                {c.features ? (
+                  <div className="mt-3">
+                    <h6 className="h6 border-bottom pb-1">Features</h6>
+                    <div className="row row-cols-2 g-2 small">
+                      {"hairColor" in c.features && <div>Hair Color: <span className="text-secondary">{c.features.hairColor}</span></div>}
+                      {"hairStyle" in c.features && <div>Hair Style: <span className="text-secondary">{c.features.hairStyle}</span></div>}
+                      {"hairTexture" in c.features && <div>Hair Texture: <span className="text-secondary">{c.features.hairTexture}</span></div>}
+                      {"eyeColor" in c.features && <div>Eye Color: <span className="text-secondary">{c.features.eyeColor}</span></div>}
+                      {"complexion" in c.features && <div>Complexion: <span className="text-secondary">{c.features.complexion}</span></div>}
+                    </div>
+                  </div>
+                ) : null}
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    };
+
+    /* ===== Roster (selector) ===== */
+    function CharacterRoster({ list }) {
+      const [activeName, setActiveName] = useState(list[0]?.meta.name || "");
+      const active = useMemo(() => list.find(x => x.meta.name === activeName), [list, activeName]);
+
+      return (
+        <div className="d-grid gap-3">
+          <div className="d-flex align-items-center gap-2">
+            <label htmlFor="character-select" className="small text-secondary">Character:</label>
+            <select
+              id="character-select"
+              className="form-select form-select-sm w-auto"
+              value={activeName}
+              onChange={(e) => setActiveName(e.target.value)}
+            >
+              {list.map(c => <option key={c.meta.name} value={c.meta.name}>{c.meta.name}</option>)}
+            </select>
+          </div>
+          {active && <CharacterProfile c={active} />}
+        </div>
+      );
+    }
+
+    /* ===== Loader (fetch characters.json) ===== */
+    function CharacterLoader() {
+      const [list, setList] = useState(null);
+      const [error, setError] = useState(null);
+
+      useEffect(() => {
+        const url = `characters.json?v=${Date.now()}`; // cache-bust during dev
+        fetch(url)
+          .then(r => {
+            if (!r.ok) throw new Error(`Failed to load ${url} (${r.status})`);
+            return r.json();
+          })
+          .then(setList)
+          .catch(setError);
+      }, []);
+
+      if (error) return <div className="text-danger small">{String(error.message || error)}</div>;
+      if (!list) return <div className="small text-secondary">Loading characters…</div>;
+      return <CharacterRoster list={list} />;
+    }
+
+    /* ===== Mount ===== */
+    ReactDOM.createRoot(document.getElementById("chronotheus-app")).render(<CharacterLoader />);
+  </script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Thrakmahr's Realm</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Ongoing and planned projects by Thrakmahr, including launchers, maps, and group tools for GemStone IV.">
+
+    <!-- FantaCSS Theme -->
+    <link rel="stylesheet" href="https://unpkg.com/jamezmca/fanta.min.css">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Custom Styles (optional) -->
+    <link href="styles.css" rel="stylesheet">
+    <!-- Favicon (PNG) and touch icon -->
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body class="bg-dark text-light">
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Thrakmahr's Realm</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+                    <li class="nav-item"><a class="nav-link" href="scripts.html">Scripts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="container my-5">
+        <h1>My open project</h1>
+        <table class="table table-dark table-bordered table-hover table-wrap">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Goal</th>
+                    <th>Current Status</th>
+                    <th>Download Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="#" data-bs-toggle="modal" data-bs-target="#groupLauncherModal">Group Launcher</a></td>
+                    <td>A Gemstone IV launcher that stays open and allows you to keep launching new characters. It requires you to configure accounts in lich.rbw first, then retrieves character names and allows for them to be organized into teams. You can launch a character individually or click the team name to launch all members of that team.</td>
+                    <td>Alpha version 1</td>
+                    <td><a href="https://1drv.ms/u/c/78b9e902d0dad759/EdPmWLAFAYZGmBIa6DGkypUBSGKF_C9GR0CzWYYmgLN5LQ?e=s1yJzy" target="_blank" rel="noopener noreferrer">Download</a></td>
+                </tr>
+                <tr>
+                    <td><a href="#" data-bs-toggle="modal" data-bs-target="#statusModal">GemStone Group Status Page</a></td>
+                    <td>The ability to see all important stats, active spells, and current injury status for all characters in a group</td>
+                    <td>Work in progress</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><a href="#" data-bs-toggle="modal" data-bs-target="#mapModal">Group Map</a></td>
+                    <td>A shared map that shows the map of the leader with different color circles indicating where each member of the group is</td>
+                    <td>Not Yet Started</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><a href="#" data-bs-toggle="modal" data-bs-target="#artModal">Gemstone Character Art Creator</a></td>
+                    <td>Take character description and some toggleable features to give you a solid AI Image creation prompt</td>
+                    <td>Not Yet Started</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Modal for Group Launcher -->
+    <div class="modal fade" id="groupLauncherModal" tabindex="-1" aria-labelledby="groupLauncherLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-dark text-light border border-warning">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="groupLauncherLabel">Group Launcher Preview</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                <img src="images/group-launcher-preview.png" alt="Group Launcher Preview"
+                         class="img-fluid rounded border border-warning shadow mx-auto d-block" style="width:50%;">
+                    <p class="mt-3">This image shows the Group Launcher UI with team-based grouping and inline controls.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="statusModal" tabindex="-1" aria-labelledby="statusLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-dark text-light border border-warning">
+        <div class="modal-header">
+            <h5 class="modal-title" id="statusLabel">Group Status Preview</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+            <img src="images/group-status-preview.png" alt="Group Status Preview"
+                class="img-fluid rounded border border-warning shadow mx-auto d-block" style="width:50%;">
+            <p class="mt-3">Mock up of a HUD shows health, mana, stance, and active spells for each character in your group — all in one tactical view.</p>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="mapModal" tabindex="-1" aria-labelledby="mapLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-dark text-light border border-warning">
+        <div class="modal-header">
+            <h5 class="modal-title" id="mapLabel">Group Map Preview</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+            <img src="images/group-map-preview.png" alt="Group Map Preview"
+                class="img-fluid rounded border border-warning shadow mx-auto d-block" style="width:50%;">
+            <p class="mt-3">Mock up of a shared map shows your leader’s location and uses colored markers to track each group member’s position in real time.</p>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="artModal" tabindex="-1" aria-labelledby="artLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-dark text-light border border-warning">
+        <div class="modal-header">
+            <h5 class="modal-title" id="artLabel">Character Art Creator Preview</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+            <img src="images/character-art-preview.png" alt="Character Art Creator Preview"
+                class="img-fluid rounded border border-warning shadow mx-auto d-block" style="width:50%;">
+            <p class="mt-3">Mock Up of a tool transforms your character’s description and toggled traits into a rich AI-generated fantasy portrait.</p>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Shared Footer -->
+    <footer class="text-center py-4 bg-primary text-white">
+        <p>&copy; 2025 Thrakmahr. All rights reserved. Powered by magic and modular scripts.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "thrakmahr-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "html-validator": "^6.0.1"
+  },
+  "scripts": {
+    "validate:html": "node tools/validate-html.js"
+  }
+  
+}

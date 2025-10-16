@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News | Thrakmahr's Realm</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Latest news and updates from Thrakmahr's Realm, covering releases, updates, and community notes.">
+
+    <!-- FantaCSS Theme -->
+    <link rel="stylesheet" href="https://unpkg.com/jamezmca/fanta.min.css">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Custom Styles (optional) -->
+  <link href="styles.css" rel="stylesheet">
+    <!-- Favicon (PNG) and touch icon -->
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body class="bg-dark text-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Thrakmahr's Realm</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+                    <li class="nav-item"><a class="nav-link" href="scripts.html">Scripts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1>Latest News</h1>
+  <p>Catch up on the latest from <a href="https://gstowncrier.com/author/newsby/" target="_blank" rel="noopener noreferrer">Newsby at the TownCrier</a>.</p>
+        <div id="rss-feed" class="row gy-4 flex-column"></div>
+    </div>
+
+    <footer class="text-center py-4 bg-primary text-white">
+        <p>&copy; 2025 Thrakmahr. All rights reserved. Powered by magic and modular scripts.</p>
+    </footer>
+
+    <!-- RSS Feed Loader -->
+    <script>
+      async function loadRSS() {
+        const proxy = "https://api.rss2json.com/v1/api.json?rss_url=";
+        const feedUrl = "https://gstowncrier.com/author/newsby/feed/";
+        try {
+          const response = await fetch(proxy + encodeURIComponent(feedUrl));
+          const data = await response.json();
+
+          const container = document.getElementById("rss-feed");
+          const items = data.items.slice(0, 5);
+
+          items.forEach(item => {
+            const card = document.createElement("div");
+            card.className = "col-12";
+
+            card.innerHTML = `
+              <div class="card h-100 shadow">
+                <div class="card-body">
+                  <h5 class="card-title">${item.title}</h5>
+                  <div class="card-text">${item.content}</div>
+                  <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="btn btn-warning mt-3">Read on TownCrier</a>
+                </div>
+                <div class="card-footer text-muted small">
+                  ${new Date(item.pubDate).toLocaleDateString()}
+                </div>
+              </div>
+            `;
+            container.appendChild(card);
+          });
+        } catch (error) {
+          console.error("Failed to load RSS feed:", error);
+          document.getElementById("rss-feed").innerHTML = "<p class='text-danger'>Unable to load news updates at this time.</p>";
+        }
+      }
+
+      loadRSS();
+    </script>
+</body>
+</html>
